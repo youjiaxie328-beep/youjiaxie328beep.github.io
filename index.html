@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="传染病学期末复习站：6份二维码原卷、300道自测题、15个复习专题，以及结合教务系统授课内容整理的课程路线。">
+  <meta name="theme-color" content="#0f4f4a">
+  <title>传染病学 · 期末复习站</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="传医研习室首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" role="img"><path d="M5 21h7l3.2-8.5 5.2 18 4.3-12.2 2.8 2.7H35" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text"><strong>传医</strong><small>研习室</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#home" class="nav-link active">首页</a>
+        <a href="#qr" class="nav-link">二维码练习</a>
+        <a href="#quiz" class="nav-link">自测答题</a>
+        <a href="#outline" class="nav-link">复习提纲</a>
+        <a href="#schedule" class="nav-link">授课路线</a>
+      </nav>
+      <a class="header-cta" href="#quiz">开始自测 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>2026—2027 学年第一学期 · 传染病学</div>
+          <h1>把零散的题，<br>织成一张<span class="marker">会答题</span>的知识网。</h1>
+          <p class="hero-lead">以 <strong>6 份二维码原卷</strong>为练习入口，把教务系统的授课主线、<strong>300 道自测题</strong>和 <strong>15 个复习专题</strong>放进同一条学习路径。先做题找漏洞，再用提纲把漏洞补上。</p>
+          <div class="hero-actions">
+            <a href="#quiz" class="btn btn-primary btn-lg">立即开始自测 <span aria-hidden="true">→</span></a>
+            <a href="#qr" class="btn btn-outline btn-lg">查看二维码题库</a>
+          </div>
+          <div class="hero-stats" aria-label="学习资源统计">
+            <div class="hero-stat"><strong>06</strong><span>份二维码原卷</span></div>
+            <div class="hero-stat"><strong>294</strong><span>道原卷习题</span></div>
+            <div class="hero-stat"><strong>300</strong><span>道在线自测题</span></div>
+            <div class="hero-stat"><strong>15</strong><span>个复习专题</span></div>
+          </div>
+        </div>
+
+        <div class="hero-stage reveal" aria-label="推荐练习：脓毒性休克">
+          <div class="stage-glow"></div>
+          <img class="poster-peek" src="assets/posters/sepsis.jpg" alt="" aria-hidden="true">
+          <article class="hero-qr-card">
+            <div class="hero-qr-top"><span>今日推荐</span><span class="pill pill-coral">74 题</span></div>
+            <div class="qr-frame hero-qr-frame">
+              <img src="assets/qr/sepsis.svg" alt="脓毒性休克练习二维码">
+              <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+            </div>
+            <div class="hero-qr-info">
+              <p class="mini-label">课内同步 · 第5周</p>
+              <h2>脓毒性休克练习</h2>
+              <p>微循环三期 · 1小时集束化治疗 · 病案串题</p>
+            </div>
+            <a class="hero-qr-link" href="https://ks.wjx.com/vm/txxeGFe.aspx" target="_blank" rel="noopener noreferrer">扫码或点击进入原卷 <span aria-hidden="true">↗</span></a>
+          </article>
+          <div class="float-tag tag-one"><span class="tag-icon">✓</span><span><strong>294</strong> 道原卷习题</span></div>
+          <div class="float-tag tag-two"><span class="tag-icon">◎</span><span><strong>300</strong> 道自测题</span></div>
+          <div class="float-tag tag-three"><span class="tag-icon">⌁</span><span>教务课表 × 题库</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="qr-section" id="qr">
+      <div class="section-shell">
+        <div class="section-heading split light reveal">
+          <div>
+            <span class="section-kicker">01 / QR PRACTICE</span>
+            <h2>先扫原卷，再带着问题复习</h2>
+          </div>
+          <p>六份问卷星练习按课程重点排好。每张卡片都保留原卷二维码与直达链接；建议先限时完成原卷，再到下方自测区针对错题专题加练。</p>
+        </div>
+        <div class="qr-summary reveal" id="qrSummary"></div>
+        <div class="qr-grid" id="qrGrid"></div>
+        <div class="qr-footnote reveal">
+          <span class="dot"></span> 原始海报与净版二维码均已内置，离线也能展示；进入原卷需要联网。
+        </div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="section-shell">
+        <div class="section-heading split reveal">
+          <div>
+            <span class="section-kicker">02 / SELF TEST</span>
+            <h2>把错题变成下一次的得分点</h2>
+          </div>
+          <p>从 300 道题中按专题随机组卷。练习模式逐题解析，模拟考试统一交卷；成绩、错题和薄弱专题会自动保存在当前浏览器。</p>
+        </div>
+        <div id="quizApp" class="quiz-app reveal" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="outline-section" id="outline">
+      <div class="section-shell">
+        <div class="section-heading split reveal">
+          <div>
+            <span class="section-kicker">03 / REVIEW ATLAS</span>
+            <h2>15 个专题，把考点讲成一条线</h2>
+          </div>
+          <p>按“机制 → 表现 → 检查 → 治疗 → 易错点”整理。左侧选择专题，右侧阅读提纲；可搜索关键词，也可标记已复习。</p>
+        </div>
+        <div class="outline-tools reveal">
+          <label class="search-box" for="outlineSearch">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+            <input id="outlineSearch" type="search" placeholder="搜索：焦痂、HBV、颅内高压、疫苗……" autocomplete="off">
+          </label>
+          <div class="outline-progress-wrap">
+            <span>复习进度</span>
+            <div class="progress-track"><span id="outlineProgressBar"></span></div>
+            <strong id="outlineProgressText">0 / 15</strong>
+          </div>
+        </div>
+        <div class="outline-layout reveal">
+          <aside class="outline-nav-wrap" aria-label="专题列表">
+            <div id="outlineNav" class="outline-nav"></div>
+          </aside>
+          <div id="outlineDetail" class="outline-detail"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="schedule-section" id="schedule">
+      <div class="section-shell">
+        <div class="section-heading split reveal">
+          <div>
+            <span class="section-kicker">04 / COURSE MAP</span>
+            <h2>从课堂到考点的学习路线</h2>
+          </div>
+          <p>根据教务系统“上课任务”中的《传染病学》教学周历整理。理论课按周推进，CBL 与防护实践穿插其中；点击“看提纲”可直接跳到对应专题。</p>
+        </div>
+        <div class="course-facts reveal" id="courseFacts"></div>
+        <div class="schedule-filter reveal" id="scheduleFilter" role="group" aria-label="筛选授课类型"></div>
+        <div class="schedule-timeline" id="scheduleTimeline"></div>
+        <p class="schedule-note reveal">说明：授课信息读取自卫校教务系统，已省略教师联系电话；如遇调课、地点调整，以教务系统最新通知为准。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M5 21h7l3.2-8.5 5.2 18 4.3-12.2 2.8 2.7H35" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div><strong>传医 · 研习室</strong><p>传染病学期末复习网页</p></div>
+      </div>
+      <div class="footer-note"><p>题目与答案用于课程复习，以教材、任课教师要求及原始问卷为准。二维码指向原始问卷星练习。</p></div>
+      <a href="#top" class="footer-top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- QR modal -->
+  <div class="modal" id="qrModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog qr-modal-dialog" role="document">
+      <button class="modal-close" type="button" data-close-modal aria-label="关闭二维码弹窗">×</button>
+      <div class="qr-modal-content" id="qrModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Confirm modal -->
+  <div class="modal" id="confirmModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="modal-backdrop" data-close-confirm></div>
+    <div class="modal-dialog confirm-dialog" role="document">
+      <div class="confirm-icon" aria-hidden="true">?</div>
+      <h3 id="confirmTitle">确认交卷？</h3>
+      <p id="confirmMessage"></p>
+      <div class="confirm-actions">
+        <button class="btn btn-ghost" type="button" data-close-confirm>再检查一下</button>
+        <button class="btn btn-primary" type="button" id="confirmOk">确认</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
